@@ -1,4 +1,4 @@
-Please take a look at the [[https://developers.google.com/season-of-docs/docs/project-ideas][Project Ideas]] section before adding your ideas in the table. 
+Please take a look at the [[https://developers.google.com/season-of-docs/docs/project-ideas][Project Ideas]] section before adding your ideas to the table. 
 
 | Proposal                    | Volunteers                | Status/Results     | Tools Required?    |
 |-----------------------------+----------------+--------------------+---------------------|
