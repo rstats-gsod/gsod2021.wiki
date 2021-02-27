@@ -2,6 +2,6 @@ Please take a look at the [[https://developers.google.com/season-of-docs/docs/pr
 
 | Proposal                    | Volunteers                | Status/Results     | Tools Required?    |
 |-----------------------------+----------------+--------------------+---------------------|
-|                           |             |               |                |
+| [[https://developers.google.com/season-of-docs/docs/project-ideas][Project Idea Template]]                          |             |               |                |
 | [[userconf documentation]]              |    TBD         | NA       | bookdown, Javascript                   |
 | [[rforwards conf documentation]]             |    TBD           | NA       | bookdown |
