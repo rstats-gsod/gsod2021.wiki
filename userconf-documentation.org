@@ -7,6 +7,11 @@ There is a [[https://developers.google.com/season-of-docs/docs/project-ideas][te
 
 *** How to measure success
 
+*** Expected Impact
+
+
+*** Duration
+
 
 *** Required skills needed to work on this project?
 
