@@ -1,5 +1,3 @@
-There is a [[https://developers.google.com/season-of-docs/docs/project-ideas][template for Project Ideas]] which can also be modified to provide more information regarding documentation project/idea.
-
 ** Project idea:
 
 *** Problem
