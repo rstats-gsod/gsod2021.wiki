@@ -17,7 +17,7 @@ In short, one or more selected technical writers will get paid to work on an R-r
 
 *** Exploration phase
 
- - R community members make [[proposals]] in this wiki.
+ - R community members make [[table of proposed documentation projects][proposals]] in this wiki.
  - Proposals are discussed via issues by R community members/interested technical writers.
  - Technical writers submit a [[https://developers.google.com/season-of-docs/docs/tech-writer-statement][statement of interest]] in a proposal to the R GSoD admins.
  
