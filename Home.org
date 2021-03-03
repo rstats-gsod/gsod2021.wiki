@@ -1,6 +1,6 @@
-Welcome to the GSoD 2021 wiki, which will be the central hub of information about the R Project participation in the Google Seeason of Docs (GSoD). Administrators are Heather Turner <email>, Matt Bannert <email>.
+Welcome to the GSoD 2021 wiki, which will be the central hub of information about the R Project participation in the Google Seeason of Docs (GSoD). Administrators are Heather Turner <heather.turner@r-project.org>, Matt Bannert <email>.
 
-To learn more about the [[https://www.r-project.org/][R Project for Statistical Computing click here]].
+Learn more about the [[https://www.r-project.org/][R Project for Statistical Computing]].
 
 Important resources for participants include:
 - [[https://developers.google.com/season-of-docs/docs/faq][GSoD FAQ]]
@@ -8,7 +8,28 @@ Important resources for participants include:
 
 ** Overview of GSoD
 
+In short, one or more selected technical writers will get paid to work on an R-related documentation project part-time (5-30 hours/week) during the season (mid-May to mid-November).
 
+*** Key differences from Google Summer of Code
+
+ - Only one project can be funded.
+ - The program is not restricted to students. Technical writers will have professional technical writing skills or equivalent relevant experience.
+
+*** Exploration phase
+
+ - R community members make [[proposals]] in this wiki.
+ - Proposals are discussed via issues by R community members/interested technical writers.
+ - Technical writers submit a [[https://developers.google.com/season-of-docs/docs/tech-writer-statement][statement of interest]] in a proposal to the R GSoD admins.
+ 
+*** Application phase
+
+ - The admins will select the most promising proposal (if more than one idea is proposed) and submit a proposal and budget to Google.
+
+*** Project phase
+
+ - If the application is successful one or more technical writers are selected based on the statements of interest.
+ - The technical writer(s) work during the season on a freelance basis, paid by project milestones.
+ - The project is written up in a case study.
 
 ** Proposed Projects 
 See: [[table of proposed documentation projects]]
@@ -17,3 +38,12 @@ See: [[table of proposed documentation projects]]
 
 ** Status and Timeline
 Selected events from the [[https://developers.google.com/season-of-docs/docs/timeline][official timeline]]: 
+
+| When            | What                                                                    |
+|-----------------+-------------------------------------------------------------------------|
+| Feb 9           | Organizations can begin submitting applications to Google               |
+| Mar 26          | Organization application deadline                                       |
+| Apr 16          | Accepted organizations announced, doc development can begin             |
+| May 17          | Technical writer hiring deadline                                        |
+| July 16         | Organization administrators begin to submit monthly evaluations         |
+| Nov 16          | Organization administrators submit their case study and final project evaluation |
