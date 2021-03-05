@@ -1,0 +1,45 @@
+** Project idea: Create a dashboard for the useR! conference
+
+*** Problem
+
+Detailed information on past useR! conferences is not available in a complete or accessible format. The R Foundation Conference Committee (RFCC) spends a lot of time digging up and passing on information to prospective/current organizers in emails, chat forums and meetings. Current organizers also spend time gathering data to inform their plans and to attract participants and sponsors, especially from geographical regions further away from where useR! has been hosted (mostly Europe and the USA).
+
+*** Details of Documentation Project
+
+The project would create a dashboard to document key information about past useR! conferences. Dashboards have proved useful in the R community to aid the organization of projects (e.g. [[https://rconsortium.github.io/project-analysis/isc.html][the R Consortium Infrastructure Steering Committee Projects Dashboard]]) and to provide a record for the community, promoting engagement (e.g. [[https://apps.garrickadenbuie.com/user-2019/][useR!2019]]).
+
+The dashboard would build on information that has been gathered in the [[https://gitlab.com/rconf/userorganization][useRorganization GitLab repo]] by the RFCC and useR! 2021 organizers. Some examples of data in this repo that could be presented in the dashboard include:
+
+- past keynote speakers (2004-2020)
+- past program committee members (2004-2019)
+- numbers of presentations, of different formats (talks, lightning talks, posters, 2015-2020)
+- photos of speakers, the venue and other highlights (2018)
+- tweets about the conference (2014-2020)
+
+Further relevant data would include records of past tutorials and presentations (authors, topics). 
+
+If time allows, the dashboard could be extended to summarize demographics of participants and people in notable roles, where data is available. Some summaries have been published by Forwards, the R Foundation taskforce for under-represented groups on their [[https://forwards.github.io/data/#conferences][Data page]], but this information is not up-to-date (covers 2011-2017). 
+
+*** How to measure success
+
+It is not feasible to monitor time spent by the RFCC or useR! organizers on queries that could be answered with the new dashboard. In some years no one from the RFCC is directly involved in the organization, so we will receive more queries to the R-conferences@R-project.org email. In other years one or more of us is on the organization team and/or program committee, so will handle more queries on personal email or on an organizer forum such as Slack. Identifying messages that relate to information covered by the dashboard would be a substantial project in itself.
+
+Instead, the success of this project will be measured by improvements to the documented information and by the amount of use the dashboard receives. We will consider the project a success if
+
+ - The new dashboard documents key information (e.g. keynote speakers, program committee members, presentation numbers) for at least 5 years, up to the present year.
+ - The new dashboard fills gaps in the current records (e.g. tutorial presenters/topics).
+ - The new dashboard is used by useR! organizers and the wider R community. This would be measured by page views and by searching for links to the dashboard in the organizer communication (e.g. Slack workspace) and internet (e.g. with Google Search Console).
+
+*** Duration
+
+*** Required skills needed to work on this project?
+
+- *Nice to have*: experience on the organizing or program committee of useR!, or a similar conference.
+
+*** Volunteers
+
+- Heather Turner (@hturner), a member of both RFCC and Forwards, can assist with gathering data and advise on how to analyze/summarize the data.
+
+*** Contact info
+
+Technical writers interested in working on this project should send an email to heather.turner@r-project.org. Please include links to your technical writing work or portfolio/résumé/CV.
