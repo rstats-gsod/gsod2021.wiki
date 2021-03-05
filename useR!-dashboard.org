@@ -34,7 +34,12 @@ Instead, the success of this project will be measured by improvements to the doc
 
 *** Required skills needed to work on this project?
 
-- *Nice to have*: experience on the organizing or program committee of useR!, or a similar conference.
+- *Must have*: 
+    - Working knowledge of git (GitLab/GitHub).
+
+- *Nice to have*: 
+    - Working knowledge of R to produce table and graphics.
+    - Experience on the organizing or program committee of useR!, or a similar conference.
 
 *** Volunteers
 
