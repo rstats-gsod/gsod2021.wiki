@@ -3,5 +3,5 @@ Please take a look at the [[https://developers.google.com/season-of-docs/docs/pr
 | Proposal                    | Volunteers                | Status/Results     | Tools Required?    |
 |-----------------------------+----------------+--------------------+---------------------|
 | [[https://developers.google.com/season-of-docs/docs/project-ideas][Example Project Ideas]]      |             |               |                |
-| [[useR!-dashboard]]              |    Heather Turner, Other TBD         | NA       | git, Javascript, possibly R       |
+| [[useR!-dashboard][useR! dashboard]]              |    Heather Turner, Other TBD         | NA       | git, Javascript, possibly R       |
 | [[rforwards conf documentation]]             |    TBD           | NA       | bookdown |
