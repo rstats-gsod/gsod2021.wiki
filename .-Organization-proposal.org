@@ -104,9 +104,9 @@ Therefore, we will consider the project a success if
 | Budget item     | Amount     | Running Total | Notes/justifications  |
 |-----------------+------------+---------------+-----------------------|
 | Technical writer 1: organize and update existing documentation on useR! organization into knowledgebase |  4500  |  4500  | Experienced technical writer from lower-middle income country    |
-| Technical writer 2: develop useR! information board and add references to knowledgebase |  4500  |  4500  | Experienced technical writer from lower-middle income country |   
-| Senior writer/editor: direct and review updates to knowledgebase and information board | 3000 | 3000 |  Experienced technical writer from high income country    |
-| Admin | | | |
+| Technical writer 2: develop useR! information board and add references to knowledgebase |  4500  |  9000  | Experienced technical writer from lower-middle income country |   
+| Senior writer/editor: direct and review updates to knowledgebase and information board | 3000 | 12000 |  Experienced technical writer from high income country    |
+| Admin | 1560 | 13560| 10% Open Collective fees + 3% payment processing fees|
 
 *Additional information
 ** Include here any additional information that is relevant to your proposal.
