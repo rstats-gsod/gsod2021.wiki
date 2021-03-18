@@ -64,7 +64,16 @@ The information board could be extended to summarize demographics of participant
 
 For both the knowledgebase and information board, gaps in the existing documentation would be identified and filled as time allows.
 
-We have received a lot of interest in this project from strong candidates. We propose to hire one technical writer to focus on the knowledgebase and one technical writer to focus on the information board, each working ~10-20hrs/month for 6 months. We will also hire an editor/senior writer with direct experience of useR! organization to work 4-6hrs/month to direct the work and ensure the pieces fit together. The project will benefit from 5 highly-experienced volunteers, who between them can provide background information, and review and copy-edit documentation. Most of the volunteers are able to offer their time without requiring a stipend.
+We have received a lot of interest in this project from strong candidates. We propose to hire one technical writer to focus on the knowledgebase and one technical writer to focus on the information board, each working ~10-20hrs/month for 6 months. We will also hire an editor/senior writer with direct experience of useR! organization to work 4-6hrs/month to direct the work and ensure the pieces fit together. 
+
+The project will benefit from the mentoring and advice of 5 highly-experienced volunteers:
+ - Heather Turner (@hturner), a member of both RFCC and Forwards, can assist with gathering facts and figures, navigating existing documentation and creating a workplan.
+ - Achim Zeleis (@zeileis), co-founder of useR! and a member of the RFCC can assist with questions on past useR! conferences.
+ - Natalie Vialaneix (@tuxette), chair of useR! 2019, can advise on relevant data to include and what would be useful for organizers.
+ - Yanina Bellini Saibene (@yabellini), a global co-ordinator of useR! 2021, can advise on recent developments especially regarding tutorials, branding and community partners.
+ - John Nash (@nashjc), author of several books on numerical computing and past editor on publications including American Statistician, SSC Liaison (Statistical Society of Canada), can help with copy-editing.
+
+Most of the volunteers are able to offer their time without requiring a stipend.
 
 ** Measuring your project’s success
 /How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?/
@@ -91,9 +100,17 @@ Therefore, we will consider the project a success if
 /Downstream donations to other open source projects should be no more than 10% of your budget total./
 /Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole./
 
+
+| Budget item     | Amount     | Running Total | Notes/justifications  |
+|-----------------+------------+---------------+-----------------------|
+| Technical writer 1: organize and update existing documentation on useR! organization into knowledgebase |  4500  |  4500  | Experienced technical writer from lower-middle income country    |
+| Technical writer 2: develop useR! information board and add references to knowledgebase |  4500  |  4500  | Experienced technical writer from lower-middle income country |   
+| Senior writer/editor: direct and review updates to knowledgebase and information board | 3000 | 3000 |  Experienced technical writer from high income country    |
+| Admin | | | |
+
 *Additional information
 ** Include here any additional information that is relevant to your proposal.
 
 *Previous experience with technical writers or documentation:* Heather Turner, one of the admins and project mentors, is currently co-mentoring a student developer who is working on the first draft of a contributor guide for the R project: [[https://github.com/forwards/rdevguide][rdevguide]]. This project started in mid-February and will finish in mid-May, so we will be able to apply experience from this documentation project to the current project. Heather is based in the UK, her co-mentor is based in the US and the student developer is based in India. We have weekly 30 minute Zoom calls to discuss the documentation plans and advise on content. We are supported by a wider group of volunteers from the R Contribution Working Group, a group working on initiatives to encouraging new contributors to the R project. Co-mentors or volunteers review pull requests to the documentation via GitHub and provide additional support through the R-devel Slack workspace. As the current project is more spread out, we plan for the writers to meet monthly with the Senior Writer/Editor and monthly with the volunteers. The documentation would be maintained on GitHub/GitLab, so we can track progress and review pull requests as required. Further support would be provided by email. 
 
-*Previous participation in Season of Docs, Google Summer of Code or others:* 
+*Previous participation in Season of Docs, Google Summer of Code or others:* This is the first application of the R project to Season of Docs. The R Project has been participating as a Google Summer of Code (GSoC) organization every year since 2008. We typically have around 20 student projects, with a low failure rate (all students completed successfully in 2020). The program has supported the development of code, tests and documentation for a larger number of new and existing R packages, as well as other infrastructure, such as the [[https://github.com/benubah/r-community-explorer][the R Community Explorer]]. Many students have stayed engaged with the R community, returning as GSoC mentors/admins or becoming involved in other community groups such as R User Groups (meetups) or https://rweekly.org/. The volunteers on this project include a past GSoC admin who has mentored several GSoC projects (John C. Nash, @nashjc) and another past GSoC mentor (Natalie Vialaneix, @tuxette). Their experience will help to onboard the technical writers and to ensure this project stays on track.
