@@ -44,6 +44,8 @@ Instead, the success of this project will be measured by improvements to the doc
 *** Volunteers
 
 - Heather Turner (@hturner), a member of both RFCC and Forwards, can assist with gathering data and advise on how to analyze/summarize the data.
+- Achim Zeleis (@zeileis), co-founder of useR! and a member of the RFCC can assist with questions on past useR! conferences.
+- Natalie Vialaneix (@tuxette), chair of useR! 2019, can advise on relevant data to include and what would be useful for organizers.
 
 *** Contact info
 
