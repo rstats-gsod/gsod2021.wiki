@@ -1,0 +1,99 @@
+Organize useR! Conference Documentation - The R Project
+
+/Your proposal title should be short and specific. “Update ORGNAME Contributor Guide” is a good proposal title. “Documentation Improvements” is too vague; “Update Sections 5,7,23,99 of Contributor Guide, Create FAQ, and Create Style Guide” is too long./
+
+** About your organization
+/In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world./
+ 
+R is an integrated suite of software facilities for data manipulation, calculation and graphical display. It includes
+ * an effective data handling and storage facility,
+ * a suite of operators for calculations on arrays, in particular matrices,
+ * a large, coherent, integrated collection of intermediate tools for data analysis,
+ * graphical facilities for data analysis and display either on-screen or on hardcopy, and
+ * a well-developed, simple and effective programming language, which includes conditionals, loops, user-defined recursive functions, and input and output facilities. 
+R is available under the GNU General Public License (first major release in the year 2000). There are thousands of add-on packages available through the Comprehensive R Archive Network, extending the core functionality of R to cover a wide range of tools for modern data science. 
+
+R is used by millions worldwide across academia, industry, government and the non-profit sector. It is especially widely used in life, earth and social science research; finance, healthcare, retail, manufacturing and the public sector. 
+
+The R Foundation is a not-for-profit organization working in the public interest. It has been founded by the members of the R Development Core Team in order to
+
+ * Provide support for the R project and other innovations in statistical computing.
+ * Provide a reference point for interacting with the R development community.
+ * Hold and administer the copyright of R software and documentation.
+
+** About your project
+
+*** Your project’s problem
+/Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?/
+
+useR!, the main conference of the R user/developer community organized by the R Foundation, is organized by a different team of (mostly voluntary) organizers each year.  Although organizers from one conference will pass information from one year to the next, this usually comes in the form of a massive information dump and the new organizers have to wade through many local/event-specific details to find information relevant for the current year. Long-term history is lost, so each set of organizers often re-evaluates similar tools and processes. Organizations that work with organizers across years, e.g. the R Foundation Conference Committee (RFCC) that selects hosts, or Forwards, the R Foundation taskforce for women and underrepresented groups, often end up re-explaining processes and it can be difficult to ensure improvements made one year are carried over. There has been some effort to gather information centrally, but it is patchy and not in an easily digestible/navigatable form.
+
+Organizing the useR! documentation will ease the burden on community organizers and help us to sustain a high-quality conference for users and contributors. 
+
+Your project’s scope
+/Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project./
+
+This project will gather existing pieces of documentation currently stored in git repositories and organize these into two outputs:
+
+1. A useR! knowledgebase in the form of a web book, for HOWTOs. A good example of a knowledgebase from the wider R community is the [[https://knowledgebase.satrdays.org/][satRdays knowledgebase]]. The [[https://discover-cookbook.numfocus.org/][DISCOVER cookbook]] is another nice example that focuses on diversity and inclusion in scientific computing conferences.
+2. A useR! information board, for facts and figures on past useR!s. Dashboards have proved useful in the R community to aid the organization of projects (e.g. [[https://rconsortium.github.io/project-analysis/isc.html][the R Consortium Infrastructure Steering Committee Projects Dashboard]]) and to provide a record for the community, promoting engagement (e.g. [[https://apps.garrickadenbuie.com/user-2019/][useR!2019]]).
+
+Existing documentation includes:
+
+ - The [[https://github.com/forwards/conferences][set of HOWTOs written by Forwards]], on aspects that support diversity and inclusion:
+   - Practical implementation of the code of conduct
+   - Organizing community-focused events as part of the conference (newbie session, sessions for community groups)
+   - Outreach initiatives (diversity scholarships, conference buddies)
+ - The [[https://github.com/forwards/event_best_practices][event best practices written by Forwards]], on creating a conference that is accessible. Some work on extending this to the virtual conference setting was done in this [[https://user2021.r-project.org/blog/2021/02/17/preparing-for-an-accessible-conference/][blog post by the useR! 2021 diversity team]].
+ - The [[https://gitlab.com/rconf/userorganization][useRorganization GitLab]], created by the RFCC and useR! 2021 organizers. This includes information about:
+    - Captioning.
+    - Logo files and a corporate identity manual.
+    - Tools and processes for reviewing contributed presentations.
+    - Tools and processes for reviewing tutorials.
+    - Email templates (e.g. invite emails).
+    - Past sponsorship brochures.
+ 
+The useRorganization GitLab also contains data that would be made accessible with the information board, currently:
+- past keynote speakers (2004-2020)
+- past program committee members (2004-2019)
+- numbers of presentations, of different formats (talks, lightning talks, posters, 2015-2020)
+- photos of speakers, the venue and other highlights (2018)
+- tweets about the conference (2014-2020)
+
+The information board could be extended to summarize demographics of participants and people in notable roles, where data is available. Some summaries have been published by Forwards, the R Foundation taskforce for under-represented groups on their [[https://forwards.github.io/data/#conferences][Data page]], but this information is not up-to-date (covers 2011-2017). 
+
+For both the knowledgebase and information board, gaps in the existing documentation would be identified and filled as time allows.
+
+We have received a lot of interest in this project from strong candidates. We propose to hire one technical writer to focus on the knowledgebase and one technical writer to focus on the information board, each working ~10-20hrs/month for 6 months. We will also hire an editor/senior writer with direct experience of useR! organization to work 4-6hrs/month to direct the work and ensure the pieces fit together. The project will benefit from 5 highly-experienced volunteers, who between them can provide background information, and review and copy-edit documentation. Most of the volunteers are able to offer their time without requiring a stipend.
+
+** Measuring your project’s success
+/How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?/
+
+The project will be successful if the knowledgebase and information board become the authoritative sources of documentation on the useR! conference. The importance of the documentation should be reflected by organizers using it and contributing back to keep the information up-to-date. However, since the useR! conference is in July, we would not expect heavy use of the new documentation before the final evaluation.
+
+Therefore, we will consider the project a success if
+
+ - At least 80% of the conference-related markdown files currently maintained in the useRorganization GitLab repository and the Forwards conferences and event_best_practices GitHub repositories are deprecated by incorporating and updating that information in the knowledgebase.
+ - The information board documents key information (e.g. keynote speakers, program committee members, presentation numbers) for at least 5 years, up to the present year.
+ - The new dashboard is used by useR! organizers and the wider R community. This would be measured by searching for links to the dashboard in the organizer communication (e.g. Slack workspace) and internet (e.g. with Google Search Console).
+- At least two community members that are not directly involved in the project contribute corrections/updates to the documentation or data sources it relies on, by making a pull request on commit to the git repository.
+
+* Project budget
+/General guidelines/
+/You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal./
+/All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, please provide additional information to justify your budget./
+/We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible./
+/We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount./
+/Other possible expenses include:/
+/Design work to create branding, logos, templates, or other design assets for your documentation site/
+/Minimal amounts (<US00) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google./
+/Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than 00 per volunteer, please)/
+/Downstream donations to other open source projects should be no more than 10% of your budget total./
+/Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole./
+
+*Additional information
+** Include here any additional information that is relevant to your proposal.
+
+*Previous experience with technical writers or documentation:* Heather Turner, one of the admins and project mentors, is currently co-mentoring a student developer who is working on the first draft of a contributor guide for the R project: [[https://github.com/forwards/rdevguide][rdevguide]]. This project started in mid-February and will finish in mid-May, so we will be able to apply experience from this documentation project to the current project. Heather is based in the UK, her co-mentor is based in the US and the student developer is based in India. We have weekly 30 minute Zoom calls to discuss the documentation plans and advise on content. We are supported by a wider group of volunteers from the R Contribution Working Group, a group working on initiatives to encouraging new contributors to the R project. Co-mentors or volunteers review pull requests to the documentation via GitHub and provide additional support through the R-devel Slack workspace. As the current project is more spread out, we plan for the writers to meet monthly with the Senior Writer/Editor and monthly with the volunteers. The documentation would be maintained on GitHub/GitLab, so we can track progress and review pull requests as required. Further support would be provided by email. 
+
+*Previous participation in Season of Docs, Google Summer of Code or others:* 
