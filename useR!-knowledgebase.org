@@ -48,11 +48,11 @@ If a writer has more availability, or there are two interested writers, the proj
 
 The documentation should be easy for R community members to contribute to. This suggests a markdown-based format, such as Hugo or bookdown. However, we are open to suggestions from interested technical writers.
 
-* **Must have**:
+* *Must have*:
     - Working knowledge of git (GitLab/GitHub).
     - Working knowledge of a documentation tool, e.g. Hugo, bookdown.
 
-* **Nice to have**:
+* *Nice to have*:
     - Experience of conference organization
 
 *** Volunteers
