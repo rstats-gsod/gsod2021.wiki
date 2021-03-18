@@ -58,6 +58,8 @@ The documentation should be easy for R community members to contribute to. This 
 *** Volunteers
 
     - Heather Turner (@hturner), a member of both RFCC and Forwards, can assist with navigating the existing documentation and creating a workplan for the knowledgebase.
+    - Yanina Bellini Saibene (@yabellini), a global co-ordinator of useR! 2021, can advise on the topics of tutorials, branding and community partners (the latter is a new topic to be documented).
+    - John Nash (@nashjc), author of several books on numerical computing and past editor on publications including American Statistician, SSC Liaison (Statistical Society of Canada), can help with copy-editing.
 
 *** Contact info
 
