@@ -1,4 +1,4 @@
-Welcome to the GSoD 2021 wiki, which will be the central hub of information about the R Project participation in the Google Seeason of Docs (GSoD). Administrators are Heather Turner <heather.turner@r-project.org>, Matt Bannert <bannert@kof.ethz.ch>.
+Welcome to the GSoD 2021 wiki, which will be the central hub of information about the R Project participation in the Google Season of Docs (GSoD). Administrators are Heather Turner <heather.turner@r-project.org>, Matt Bannert <bannert@kof.ethz.ch>.
 
 Learn more about the [[https://www.r-project.org/][R Project for Statistical Computing]].
 
