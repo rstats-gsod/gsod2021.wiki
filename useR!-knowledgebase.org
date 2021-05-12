@@ -1,3 +1,5 @@
+NOTICE: The R Project is an [[https://developers.google.com/season-of-docs/docs/participants][accepted organization for GSoD 2021]]. We have already [[https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Writers][selected the writers for our project]]. The below project idea is kept for reference.
+
 ** Project idea: create a knowledgebase for organizing the useR! conference
 
 *** Problem
