@@ -1,3 +1,5 @@
+NOTICE: The R Project is an [[https://developers.google.com/season-of-docs/docs/participants][accepted organization for GSoD 2021]]. We have already [[https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Writers][selected the writers for our project]]. The below table of project ideas is kept for reference.
+
 Please take a look at the [[https://developers.google.com/season-of-docs/docs/project-ideas][Project Ideas]] section before adding your ideas to the table. 
 
 | Proposal                    | Volunteers                | Status/Results     | Tools Required?    |
