@@ -43,14 +43,17 @@ The following people contributed as writers to the knowledge base:
 - Nathalie Vialaneix
 
 Heather Turner and Matthias Bannert supported the project as GSOD admins. 
+The project used the time and scope according to the original proposal. 
 
+### What went well? 
 
+The project management worked well and was able to overcome major hurdles such key contributors dropping out. We were able to integrate and coordinate a diverse group of people across timezones. We would definitely choose similar roles for such project again -- in particular the project lead role paid off. 
 
-### How long did the project take to complete (if completed). <!-- noa: we used all the time/scope allocated as planned --> 
+### What was unexpected? What hurdles or setbacks did you face?
 
-What went well? <!-- noa: project management, integrating people across timezones/geographies, steering group availability, meeting minutes / project lead -->
+<!-- Matt: Made it till here by Friday night, will go further down, if nobody picks this up before my next session --> 
 
-### What was unexpected? What hurdles or setbacks did you face? <!-- noa: in August several people became unavailable for a few weeks for personal reasons. One person decided not to come back In septemebr we regrouped, recruited a replacement and pick up the pace to make up for lost time. --> 
+ <!-- noa: in August several people became unavailable for a few weeks for personal reasons. One person decided not to come back In septemebr we regrouped, recruited a replacement and pick up the pace to make up for lost time. --> 
 
 ### What documentation was created, updated, improved, or removed? <!-- noa: brand new infoboard, and knowledge base -->
 
