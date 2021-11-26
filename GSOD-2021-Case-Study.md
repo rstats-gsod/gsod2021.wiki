@@ -11,18 +11,36 @@ In this project, we gather facts about previous useR! conferences as well as exi
 
 
 
-## Project description: a narrative description of your project. Include: 
-How you created your proposal (and link to the original project ideas page).
-How you recruited and selected a technical writer or other participants.
-Who worked on the project (use usernames if requested by participants).
-How long did the project take to complete (if completed). <!-- noa: we used all the time/scope allocated as planned --> 
+## Project description: a narrative description of your project.
+
+Include: 
+
+<!-- Matt: I suggest to write one paragraph, i.e., at least 2 sentences for each of these questions / bullets (and then probably remove the h3 header artificially introduced by me. -->
+
+### How you created your proposal (and link to the original project ideas page).
+
+### How you recruited and selected a technical writer or other participants.
+
+The organization of useR! 2021 was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for the 
+<!-- Matt editing this paragraph -->
+
+
+
+### Who worked on the project (use usernames if requested by participants).
+
+### How long did the project take to complete (if completed). <!-- noa: we used all the time/scope allocated as planned --> 
+
 What went well? <!-- noa: project management, integrating people across timezones/geographies, steering group availability, meeting minutes / project lead -->
-What was unexpected? What hurdles or setbacks did you face? <!-- noa: in August several people became unavailable for a few weeks for personal reasons. One person decided not to come back In septemebr we regrouped, recruited a replacement and pick up the pace to make up for lost time. --> 
-What documentation was created, updated, improved, or removed? <!-- noa: brand new infoboard, and knowledge base -->
+
+### What was unexpected? What hurdles or setbacks did you face? <!-- noa: in August several people became unavailable for a few weeks for personal reasons. One person decided not to come back In septemebr we regrouped, recruited a replacement and pick up the pace to make up for lost time. --> 
+
+### What documentation was created, updated, improved, or removed? <!-- noa: brand new infoboard, and knowledge base -->
 
 ## Did this project result in any new or updated processes or procedures in your organization?
 
 <!-- yes, after each useR! organizers will update both the infoboard and the knowledge base for future organizers. on boarding processes of new useR! processes now include using these documentation to learn how to run the conference. -->
+
+
 
 ## Metrics: 
 What metrics were chosen to measure the success of the project?
