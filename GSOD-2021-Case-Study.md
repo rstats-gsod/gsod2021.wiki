@@ -7,11 +7,9 @@ The annual conference of the R Project for Statistical computing is organized by
 
 ## Proposal abstract: a brief summary of the original organization proposal
 
-This project will gather existing pieces of documentation currently stored in git repositories and organize these into two outputs:
-A useR! knowledgebase in the form of a web book, for HOWTOs. A good example of a knowledgebase from the wider R community is the satRdays knowledgebase. The DISCOVER cookbook is another nice example that focuses on diversity and inclusion in scientific computing conferences.
-A useR! information board that aggregates and organizes links to resources, and presents facts and figures on past useR!s. The ideal information board will provide utility for exploring (filtering, sorting, summarizing, visualizing, etc) historical information, for the purpose of planning future events. Dashboards have proved useful in the R community to aid the organization of projects (e.g. the R Consortium Infrastructure Steering Committee Projects Dashboard) and to provide a record for the community, promoting engagement (e.g. useR! 2019 Tweets).
+In this project, we gather facts about previous useR! conferences as well as existing pieces of documentation around the useR! conferences and streamline this information into two main outputs: a useR! knowledge base and an interactive information dashboard. The knowledge base is organized in the form of an online book. The satRdays knowledge base from the wider community of the R Language and the DISCOVER cookbook are examples of existing HOWTOs similar to the suggested knowledge base. The cookbook's focus on diversity and inclusion in scientific computing conference has particular role model character for our proposal. The information dashboard provides a tool to interactively browse historical information. It visualizes stats and figures of past conferences and links to resources to support future planning, such as scaling and budgeting. Dashboard were useful to the R community in the based as they provide a record and promote engagment (see also useR! 2019 tweets). 
 
-<!-- noa: can be edited down -->
+
 
 ## Project description: a narrative description of your project. Include: 
 How you created your proposal (and link to the original project ideas page).
