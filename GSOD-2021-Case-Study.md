@@ -21,12 +21,30 @@ Include:
 
 ### How you recruited and selected a technical writer or other participants.
 
-The organization of useR! 2021 was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for the 
-<!-- Matt editing this paragraph -->
+The 2021 edition of useR! was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for this GSOD project.
+Participants were partly involved in the proposal, in fact the dashboard idea was suggested by the actual developer of the dashboard.
+Technical writers for the knowledge base were selected based on their written application to the GSOD admins.
 
+<!-- @Heather can you add 2 sentences about the recruiting of the technical writers -->
 
 
 ### Who worked on the project (use usernames if requested by participants).
+
+Nao Tamir worked on the project as a project lead. Ben Ubah worked as a developer for the information dashboard. 
+The following people contributed as writers to the knowledge base: 
+
+- Yanina Bellini Saibene
+- Liz Hare
+- Dorothea Hug Peter
+- Rocío Joo
+- Natalia Morandeira
+- Sangeet Moy Das
+- Andrea Sánchez-Tapia
+- Nathalie Vialaneix
+
+Heather Turner and Matthias Bannert supported the project as GSOD admins. 
+
+
 
 ### How long did the project take to complete (if completed). <!-- noa: we used all the time/scope allocated as planned --> 
 
