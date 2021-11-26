@@ -1,10 +1,9 @@
 # Case Study
 
-## Problem statement: what problem were you trying to solve with new or improved documentation?
+## Problem Statement: What Problem Were You Trying to Solve With New or Improved Documentation?
 
-Organizing the Annual useR! documentation will ease the burden on community organizers and help us to sustain a high-quality conference for R users and contributors. This is especially important as useR! plans to move to a more distributed conference model, with a main conference and regional satellite conferences, each with their own organizing team.
+The annual conference of the R Project for Statistical computing is organized by changing community organizers. New and improved documentation eases the burden on these volunteers. The new, comprehensive documentation helps us to sustain a high-quality conference and accounts for higher demands on organizers due to the need for a strong online competent. An improved, central source of documentation facilitates development and implementation of future plans as useR! plans its transition to a more distributed conference model with a main conference and regional satellites, each with their own organizing team. 
 
-<!-- noa: maybe add something about the new hybrid models, the burdens of globals orgnizers the new WG? -->
 
 ## Proposal abstract: a brief summary of the original organization proposal
 
