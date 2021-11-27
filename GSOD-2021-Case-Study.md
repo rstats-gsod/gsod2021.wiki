@@ -55,10 +55,10 @@ In August multiple contributors were unavailable for a several weeks due to pers
 
 ### What documentation was created, updated, improved, or removed? 
 
-We created a brand new knowledge base collecting, streamlining and updating information from different sources. Information about previous years was mostly gathered from different git repositories and exchange with the R Foundation Conference Committee (RFCC). The secound outlet...
+We created a brand new knowledge base collecting, streamlining and updating information from different sources. Information about previous years was mostly gathered from different git repositories and exchange with the R Foundation Conference Committee (RFCC). The secound outlet is an information dashboard statistics around the useR! conferences. Both the dashboard and knowledge base make use of R language based static website generators to create and update content. The knowledge base makes use of the R {bookdown} package to render an online book from markdown. The info dashboard is rendered using the {flexdashboard} R package. We make use of continuous integration / continuous development technique to facilitate deployment to GitLab Pages or GitHub Pages. Neither documentation tool existed before the GSOD project. 
 
 
-<!-- noa: brand new infoboard, and knowledge base -->
+
 
 ## Did this project result in any new or updated processes or procedures in your organization?
 
