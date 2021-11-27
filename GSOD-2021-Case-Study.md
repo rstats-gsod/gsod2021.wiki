@@ -67,7 +67,11 @@ Given the size and scope the useR! conferences, useR! 2022 was already in the ma
 The onboarding process for new useR! organizers will make use of both documentation tools. Particularly, pointers from one organization team to the next can use the new documentation as a homogeneous, quality source to refer to.  After each useR! conference organizers will update both, the information dashboard and the knowledge base.
 
 
-## Metrics: 
+## Metrics
+
+Because useR! is an annual conference, usage rate metrics will become most useful only after July 2022 when the 2022 edition of the conference is in the books and a new team of organizers takes over. Apart from usage and popularity 
+
+ 
 What metrics were chosen to measure the success of the project?
 Were you able to collect those metrics? <!-- yes -->
 Did they correlate with the behaviors or benchmarks you expected? <!-- even better! -->
