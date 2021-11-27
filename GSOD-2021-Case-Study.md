@@ -62,6 +62,11 @@ We created a brand new knowledge base collecting, streamlining and updating info
 
 ## Did this project result in any new or updated processes or procedures in your organization?
 
+Given the size and scope the useR! conferences, useR! 2022 was already in the making when the GSOD project started. There for we expect our work to only graze the upcoming useR! but have much larger effect on future organizers and the R Foundation conference committee...
+
+<!-- Matt I'm here now --> 
+
+
 <!-- yes, after each useR! organizers will update both the infoboard and the knowledge base for future organizers. on boarding processes of new useR! processes now include using these documentation to learn how to run the conference. -->
 
 
