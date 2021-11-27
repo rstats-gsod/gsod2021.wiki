@@ -51,11 +51,14 @@ The project management worked well and was able to overcome major hurdles such k
 
 ### What was unexpected? What hurdles or setbacks did you face?
 
-<!-- Matt: Made it till here by Friday night, will go further down, if nobody picks this up before my next session --> 
+In August multiple contributors were unavailable for a several weeks due to personal reasons. One person decided not to come back and the team had to recruit a replacement and regroup. To make up for the lost time, we had to increase our pace in the last three months of the project. An additional, but minor hurdle was the availability of historical information to the entire team. 
 
- <!-- noa: in August several people became unavailable for a few weeks for personal reasons. One person decided not to come back In septemebr we regrouped, recruited a replacement and pick up the pace to make up for lost time. --> 
+### What documentation was created, updated, improved, or removed? 
 
-### What documentation was created, updated, improved, or removed? <!-- noa: brand new infoboard, and knowledge base -->
+We created a brand new knowledge base collecting, streamlining and updating information from different sources. Information about previous years was mostly gathered from different git repositories and exchange with the R Foundation Conference Committee (RFCC). The secound outlet...
+
+
+<!-- noa: brand new infoboard, and knowledge base -->
 
 ## Did this project result in any new or updated processes or procedures in your organization?
 
