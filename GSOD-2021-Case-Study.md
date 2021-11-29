@@ -2,56 +2,63 @@
 
 Organization or Project: The R Project ([Season of Docs 2021 wiki](https://github.com/rstats-gsod/gsod2021/wiki))
 
-Organization Description: [R](https://www.r-project.org/) is an integrated suite of software facilities for data manipulation, calculation, and graphical display. There are thousands of add-on packages available through the [[https://cran.r-project.org/][Comprehensive R Archive Network (CRAN)]], extending the core functionality of R to cover a wide range of tools for modern data science. 
+Organization Description: [R](https://www.r-project.org/) is an integrated suite of software facilities for data manipulation, calculation, and graphical display. There are thousands of add-on packages available through the [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/), extending the core functionality of R to cover a wide range of tools for modern data science. 
 
-Authors: [Matt Bannert @mbannert](https://github.com/mbannert), [Noa Tamir noatamir](https://github.com/noatamir), [Heather Turner (@hturner)](https://github.com/hturner)
+Authors: [Matt Bannert (\@mbannert)](https://github.com/mbannert), [Noa Tamir (\@noatamir)](https://github.com/noatamir), [Heather Turner (\@hturner)](https://github.com/hturner)
 
-# Case Study
+## Problem Statement
 
-## Problem Statement: What Problem Were You Trying to Solve With New or Improved Documentation?
+_What Problem Were You Trying to Solve With New or Improved Documentation?_
 
-[useR!](https://www.r-project.org/conferences/), the annual conference of The R Project for Statistical Computing, is organized by a different team of community organizers each year. Before this project, information was mainly passed from one organizing team to the next in the form of a large directory/repository of files produced during the organization. This was hard to navigate, with a lot of extraneous local/event-specific detail. Long-term history was not well-preserved, with some pieces of information gathered centrally, but other information scattered in direct messages/emails/documents that were not passed on, or that was only stored in people's memories. This meant that organizers often re-evaluated/re-designed similar tools or processes and they often found it easier to ask questions of past organizers than to find out information for themselves. It also made it hard to ensure improvements made one year were carried over to later years.
+[useR!](https://www.r-project.org/conferences/), the annual conference of The R Project for Statistical Computing, is organized by a different team of community organizers each year. Before this project, information was mainly passed from one organizing team to the next in the form of a large directory or repository of files produced during the organization. This was hard to navigate, with a lot of extraneous local or event-specific detail. Long-term history was not well-preserved, with some pieces of information gathered centrally, but other information scattered in direct messages, emails, or documents that were not passed on, or that was only stored in people's memories. This meant that organizers often re-evaluated/re-designed similar tools or processes and they often found it easier to ask questions of past organizers than to find out information for themselves. It also made it hard to ensure improvements made one year were carried over to later years.
 
-New and improved documentation was required to ease the burden on both conference organizers and the voluntary groups that support them across the years, such as the R Foundation Conference Committee (RFCC). This became even more important with the higher demands on organizers due to the requirement for a strong online component. Comprehensive and centralized documentation was expected to help sustain a high-quality conference and to facilitate longer-term planning.
+New and improved documentation was required to ease the burden on both conference organizers and the voluntary groups that support them across the years, such as the R Foundation Conference Committee (RFCC). This became even more important with the higher demands on organizers due to the requirement for a strong online component.
 
-## Proposal abstract: a brief summary of the original organization proposal
+## Proposal abstract
 
-In this project, we gather facts about previous useR! conferences as well as existing pieces of documentation around the useR! conferences and streamline this information into two main outputs: a useR! knowledge base and an interactive information dashboard. The knowledge base is organized in the form of an online book. The satRdays knowledge base from the wider community of the R Language and the DISCOVER cookbook are examples of existing HOWTOs similar to the suggested knowledge base. The cookbook's focus on diversity and inclusion in scientific computing conference has particular role model character for our proposal. The information dashboard provides a tool to interactively browse historical information. It visualizes stats and figures of past conferences and links to resources to support future planning, such as scaling and budgeting. Dashboard were useful to the R community in the based as they provide a record and promote engagment (see also useR! 2019 tweets). 
+_A brief summary of the original organization proposal_
 
+This aim of this project was to gather facts about previous useR! conferences along with existing pieces of documentation and organize this information into two main outputs: a useR! knowledge base and an interactive information dashboard. The knowledge base was proposed to take the form of an online book, inspired by examples such as the [satRdays knowledge base](https://knowledgebase.satrdays.org/) and the [DISCOVER cookbook](https://discover-cookbook.numfocus.org/). The information dashboard was proposed as a tool to interactively browse historical information. 
 
+Together, the knowledge base and information board would provide comprehensive, centralized documentation that would help to sustain a high-quality conference and to facilitate longer-term planning.
 
 ## Project description: a narrative description of your project.
-
-Include: 
 
 <!-- Matt: I suggest to write one paragraph, i.e., at least 2 sentences for each of these questions / bullets (and then probably remove the h3 header artificially introduced by me. -->
 
 ### How you created your proposal (and link to the original project ideas page).
 
+The 2021 edition of useR! was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for this GSoD project.
+
+One of the organizing team (\@benubah) asked if the R Project was taking part in Season of Docs and came up with the original idea for an information board. He discussed it with \@hturner, who suggested the knowledgebase idea.
+
+\@hturner teamed up with \@mbannert to take on the role of project administrators, setting up a GitHub organization based on the [R Project's Summer of Code GitHub](https://github.com/rstats-gsoc). \@hturner drafted proposals based on each of the [project ideas](https://github.com/rstats-gsod/gsod2021/wiki/table-of-proposed-documentation-projects). These ideas were shared with the R Foundation, the R Project's GSoC Google Group (gsoc-r) and the useR! 2021 organizer Slack for feedback.
+
+Several volunteers stepped forward to help with the project. In consultation with these volunteers it was decided to merge the ideas for the final proposal.
+
 ### How you recruited and selected a technical writer or other participants.
 
-The 2021 edition of useR! was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for this GSOD project.
-Participants were partly involved in the proposal, in fact the dashboard idea was suggested by the actual developer of the dashboard.
-Technical writers for the knowledge base were selected based on their written application to the GSOD admins.
+Expressions of interest from technical writers were invited when emailing the gsoc-r mailing list and posting on the useR! 2021 organizers' Slack. Potential writers were asked to email the admins with links to their technical
+writing work or portfolio/résumé/CV. We received a few applications from members of the R community and these candidates helped to finalise the proposal.
 
-<!-- @Heather can you add 2 sentences about the recruiting of the technical writers -->
+After the R Project proposal was accepted for GSoD, we received further expressions of interest, which we continued to accept until 2 weeks before the technical writer hiring deadline. However, in the end we selected two candidates from those that expressed an early interest in our project. In addition to the technical skills shared by other candidates, these candidates had a background in and a commitment to the R community, as well as some knowledge of the useR! conference that would be beneficial for the project.
 
+Alongside the two technical writers, we directly recruited a senior writer, to help supervise the project. This selection was based on past contribution to the documentation, as well as relevant managerial experience. 
 
-### Who worked on the project (use usernames if requested by participants).
+### Who worked on the project
 
-Noa Tamir worked on the project as a project lead. Ben Ubah worked as a developer for the information dashboard. 
-The following people contributed as writers to the knowledge base: 
+Noa Tamir [(\@noatamir)](https://github.com/noatamir) worked on the project as a project lead. Ben Ubah [(\@benubah)](https://github.com/benubah) worked as a developer for the information dashboard. Sangeet Moy Das [(\@sangeetm)](https://github.com/sangeetm) worked as a technical writer on the  knowledge base for the first part of the project and Andrea Sánchez-Tapia [(\@andreasancheztapia)](https://github.com/andreasancheztapia) took over when Sangeet had to withdraw from the project for personal reasons.
+
+The following people contributed as volunteer writers to the knowledge base: 
 
 - Yanina Bellini Saibene
 - Liz Hare
 - Dorothea Hug Peter
 - Rocío Joo
 - Natalia Morandeira
-- Sangeet Moy Das
-- Andrea Sánchez-Tapia
 - Nathalie Vialaneix
 
-Heather Turner and Matthias Bannert supported the project as GSOD admins. 
+Heather Turner and Matthias Bannert supported the project as GSoD admins. 
 The project used the time and scope according to the original proposal. 
 
 ### What went well? 
