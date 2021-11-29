@@ -39,7 +39,7 @@ Technical writers for the knowledge base were selected based on their written ap
 
 ### Who worked on the project (use usernames if requested by participants).
 
-Nao Tamir worked on the project as a project lead. Ben Ubah worked as a developer for the information dashboard. 
+Noa Tamir worked on the project as a project lead. Ben Ubah worked as a developer for the information dashboard. 
 The following people contributed as writers to the knowledge base: 
 
 - Yanina Bellini Saibene
