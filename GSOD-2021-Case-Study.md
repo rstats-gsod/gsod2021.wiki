@@ -92,19 +92,14 @@ In 2-4 paragraphs, summarize your project experience. What did you learn? What w
 
 The overall project experience was very positive. First, we are confident to have started a resource with value to our community. Second, it was great to see a heterogeneous, global team successfully conduct the project and deliver on time. Third, we were able to overcome challenges thanks to organization, team effort and the apt duration of Google Season of Docs. 
 
+In future projects we would do an assessment of key risk such as team members dropping out. We would put a transparent plan B in place to cover the most common risks from the start. Doing so reduces insecurity, eases the burden of the remaining team and supports personal decisions of drop outs. 
 
-
-The team consisted of a project lead, two main contributors, a group of supporting volunteers and two GSoD admins. We learned how to meet each person at their own pace throughout different phases of their contribution and stages of the project. The project lead role helped us  manage different energy levels, preferred time of work while structuring and leading progress and content meetings alike. Based on this experience we advise other projects with multiple contributors to carefully choose a suitable person for project lead responsibilities. 
+Our team consisted of a project lead, two main contributors, a group of supporting volunteers and two GSoD admins. We learned how to meet each person at their own pace throughout different phases of their contribution and stages of the project. The project lead role helped us  manage different energy levels, preferred time of work while structuring and leading progress and content meetings alike. Based on this experience we advise other projects with multiple contributors to carefully choose a suitable person for project lead responsibilities. 
 
 
 
  
 
-
-* Be ready to quickly work out a plan B in case the team changes
-* It was great to have a heterogeneous team be succesful - this kind of work inspires us 
-* The team structure worked really well for us: 1 lead, 2 contributors, group of volunteers to support
-* Each person took some time to find ( and voice ) their own prefered time of work and had diffrent energy levels throughout the project and we learned how to meet each person at their own pace 
 
 
 ------------
