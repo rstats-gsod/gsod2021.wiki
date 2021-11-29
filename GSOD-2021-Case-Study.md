@@ -1,9 +1,18 @@
+# The R Project: Organize useR! Conference Documentation
+
+Organization or Project: The R Project ([Season of Docs 2021 wiki](https://github.com/rstats-gsod/gsod2021/wiki))
+
+Organization Description: [R](https://www.r-project.org/) is an integrated suite of software facilities for data manipulation, calculation, and graphical display. There are thousands of add-on packages available through the [[https://cran.r-project.org/][Comprehensive R Archive Network (CRAN)]], extending the core functionality of R to cover a wide range of tools for modern data science. 
+
+Authors: [Matt Bannert @mbannert](https://github.com/mbannert), [Noa Tamir noatamir](https://github.com/noatamir), [Heather Turner (@hturner)](https://github.com/hturner)
+
 # Case Study
 
 ## Problem Statement: What Problem Were You Trying to Solve With New or Improved Documentation?
 
-The annual conference of the R Project for Statistical computing is organized by changing community organizers. New and improved documentation eases the burden on these volunteers. The new, comprehensive documentation helps us to sustain a high-quality conference and accounts for higher demands on organizers due to the need for a strong online competent. An improved, central source of documentation facilitates development and implementation of future plans as useR! plans its transition to a more distributed conference model with a main conference and regional satellites, each with their own organizing team. 
+[useR!](https://www.r-project.org/conferences/), the annual conference of The R Project for Statistical Computing, is organized by a different team of community organizers each year. Before this project, information was mainly passed from one organizing team to the next in the form of a large directory/repository of files produced during the organization. This was hard to navigate, with a lot of extraneous local/event-specific detail. Long-term history was not well-preserved, with some pieces of information gathered centrally, but other information scattered in direct messages/emails/documents that were not passed on, or that was only stored in people's memories. This meant that organizers often re-evaluated/re-designed similar tools or processes and they often found it easier to ask questions of past organizers than to find out information for themselves. It also made it hard to ensure improvements made one year were carried over to later years.
 
+New and improved documentation was required to ease the burden on both conference organizers and the voluntary groups that support them across the years, such as the R Foundation Conference Committee (RFCC). This became even more important with the higher demands on organizers due to the requirement for a strong online component. Comprehensive and centralized documentation was expected to help sustain a high-quality conference and to facilitate longer-term planning.
 
 ## Proposal abstract: a brief summary of the original organization proposal
 
