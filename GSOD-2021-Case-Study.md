@@ -81,14 +81,14 @@ The onboarding process for new useR! organizers will make use of both documentat
 Because useR! is an annual conference, usage rate metrics will become most useful only after July 2022 when the 2022 edition of the conference is in the books and a new team of organizers takes over. Apart from usage and popularity metrics, the time to reach certain milestones within the yearly conference cycle are potential benchmarks to show the value of of the documentation project. Feedback from the yearly, local organizers collected by more time invariant parts of useR! organization such as the R Foundation Conference Committee or the recently assembled global useR! working group is a valuable future metric. In addition, metrics that measure the scope of the documentation such as the amount of old documentation that was replaced give insights already today.
 
  
-
+<!-- 
 
 At least 80% of the conference-related markdown files currently maintained in the useRorganization GitLab repository and the Forwards conferences and event_best_practices GitHub repositories are deprecated by incorporating and updating that information in the knowledgebase. <!-- noa/heather check with Andrea or manually -->
 The information board documents key information (e.g. keynote speakers, program committee members, presentation numbers) for at least 5 years, up to the present year. <!-- noa: done for X years back  -->
 The new dashboard is used by useR! organizers and the wider R community. This would be measured by searching for links to the dashboard in the organizer communication (e.g. Slack workspace) and internet (e.g. with Google Search Console). <!-- new organizers are using it. X% of uinique users are from the USoA where the current organizers are from  - it is our biggest source of  users at the moment [working group shortlink, USA organizers shortlink] -->
 At least two community members that are not directly involved in the project contribute corrections/updates to the documentation or data sources it relies on, by making a pull request or commit to the git repository. <!-- this is in one of hte meeting minutes and Andrea or Ben know more names. As many as X, so Y times obver -->
 
-<!-- Matt: new metric * How much is our documentation cited. * slack statistics, Qs going down over time because docs are guiding ppl better.  -->
+ -->
 
 ## Summary: 
 In 2-4 paragraphs, summarize your project experience. What did you learn? What would you do differently in the future? What advice would you give projects trying to solve a similar problem with documentation?
