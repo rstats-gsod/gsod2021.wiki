@@ -78,15 +78,10 @@ The onboarding process for new useR! organizers will make use of both documentat
 
 ## Metrics
 
-Because useR! is an annual conference, usage rate metrics will become most useful only after July 2022 when the 2022 edition of the conference is in the books and a new team of organizers takes over. Apart from usage and popularity 
+Because useR! is an annual conference, usage rate metrics will become most useful only after July 2022 when the 2022 edition of the conference is in the books and a new team of organizers takes over. Apart from usage and popularity metrics, the time to reach certain milestones within the yearly conference cycle are potential benchmarks to show the value of of the documentation project. Feedback from the yearly, local organizers collected by more time invariant parts of useR! organization such as the R Foundation Conference Committee or the recently assembled global useR! working group is a valuable future metric. In addition, metrics that measure the scope of the documentation such as the amount of old documentation that was replaced give insights already today.
 
  
-What metrics were chosen to measure the success of the project?
-Were you able to collect those metrics? <!-- yes -->
-Did they correlate with the behaviors or benchmarks you expected? <!-- even better! -->
-Did your chosen metrics change? Did you remove or add any metrics?
-According to your metrics, is your project successful? (It may be too early to tell.) <!-- YES -->
-How often do you intend to gather metrics going forward? <!-- twice yearly, because it' s ayearly conference (to check usage pre-conference, to check updates post-conference) --> 
+
 
 At least 80% of the conference-related markdown files currently maintained in the useRorganization GitLab repository and the Forwards conferences and event_best_practices GitHub repositories are deprecated by incorporating and updating that information in the knowledgebase. <!-- noa/heather check with Andrea or manually -->
 The information board documents key information (e.g. keynote speakers, program committee members, presentation numbers) for at least 5 years, up to the present year. <!-- noa: done for X years back  -->
