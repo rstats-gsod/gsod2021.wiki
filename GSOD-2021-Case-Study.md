@@ -90,7 +90,9 @@ At least two community members that are not directly involved in the project con
 ## Summary: 
 In 2-4 paragraphs, summarize your project experience. What did you learn? What would you do differently in the future? What advice would you give projects trying to solve a similar problem with documentation?
 
-The overall project experience was very positive. First, we are confident to have started a resource with value to our community. Second, it was great to see a heterogeneous, global team successfully conduct the project and deliver on time. 
+The overall project experience was very positive. First, we are confident to have started a resource with value to our community. Second, it was great to see a heterogeneous, global team successfully conduct the project and deliver on time. Third, we were able to overcame challenges thanks to organization, team effort and the apt duration of Google Season of Docs. 
+
+Our team structure worked well for us. The team consisted of a project lead, two main contributors and a group of supporting volunteers.
 
 
 * Be ready to quickly work out a plan B in case the team changes
