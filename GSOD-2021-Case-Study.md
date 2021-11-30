@@ -24,8 +24,6 @@ Together, the knowledge base and information board would provide comprehensive, 
 
 ## Project description: a narrative description of your project.
 
-<!-- Matt: I suggest to write one paragraph, i.e., at least 2 sentences for each of these questions / bullets (and then probably remove the h3 header artificially introduced by me. -->
-
 ### Creating the proposal
 
 _How did you come up with your Season of Docs proposal? What process did your organization use to decide on an idea? How did you solicit and incorporate feedback?_
@@ -107,8 +105,6 @@ In both parts of the project the regular meetings provided the opportunity to se
 
 _What was created, updated, or otherwise changed? Include links to published documentation if available. Were there any deliverables in the proposal that did not get created? List those as well._
 
-### What documentation was created, updated, improved, or removed? 
-
 We created [a brand new knowledge base](https://gitlab.com/rconf/userknowledgebase) collecting, streamlining and updating information from different sources. Information about previous years was mostly gathered from different git repositories and exchange with the R Foundation Conference Committee (RFCC). 
 
 The second output is [an information dashboard](https://gitlab.com/rconf/userinfoboard) with statistics about the useR! conferences. 
@@ -163,51 +159,31 @@ Qualitative feedback from the organizing team could also be collected by  the R 
 
 _What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.)_
 
-### What went well? 
-
 The project management worked well and helped us to overcome the hurdles we faced. We were able to integrate and coordinate a diverse group of people across wide-ranging time zones. We would definitely organize the team in a similar way for future projects -- in particular hiring someone for the project lead role really paid off, it would have been difficult for the admins or other volunteers to manage the project on top of other work.
-
-### What was unexpected? What hurdles or setbacks did you face?
 
 In August multiple contributors were unavailable for a several weeks due to various personal reasons. As mentioned earlier, one of our technical writers had to withdraw after a period of absence, so the team had to recruit a replacement and regroup. To make up for the lost time, we had to increase our pace in the last two months of the project and the writers continued to work a little beyond the planned Nov 16 delivery date to complete some issues. An additional, but minor hurdle was the availability of historical information to the entire team.
 
-## Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.)
-## Did this project result in any new or updated processes or procedures in your organization?
+Given the size and scope of the useR! conference, useR! 2022 was already in the making when the GSoD project started. Hence we expect our work to graze the upcoming useR! but have much larger effect in future years, when we hope that teams will get used to referring to the documentation from the start. The infoboard can be useful at an even earlier stage, if a prospective team is preparing a bid to host a useR! conference.
 
-Given the size and scope of the useR! conference, useR! 2022 was already in the making when the GSoD project started. Hence we expect our work to graze the upcoming useR! but have much larger effect in future years. 
-
-Because local organizers are volunteers that change every year, we believe that a comprehensive guide to common useR! processes has the most substantial impact at the beginning of a cycle when teams are being formed and tasks are shared. The same is likely the case for the statistics on the conferences that help analyze trends around the conferences as they help to set the focus for the respective upcoming conference. 
-
-The onboarding process for new useR! organizers will make use of both documentation tools. Particularly, pointers from one organization team to the next can use the new documentation as a homogeneous, quality source to refer to.  After each useR! conference organizers will update both, the information dashboard and the knowledge base.
-
+So, we consider the project successful in terms of delivering a first draft of the knowledgebase and infoboard and in terms of being a resource for volunteers with long-term involvement with useR! to support the current organizers. But we will need to continue monitoring its use up to next useR! (June, 2022) and beyond, to determine whether useR! organizers refer to it of their own accord and help to update it based on their own experience.
 
 ## Summary: 
-In 2-4 paragraphs, summarize your project experience. What did you learn? What would you do differently in the future? What advice would you give projects trying to solve a similar problem with documentation?
+
+_In 2-4 paragraphs, summarize your project experience. What did you learn? What would you do differently in the future? What advice would you give projects trying to solve a similar problem with documentation?_
 
 The overall project experience was very positive. First, we are confident to have started a resource with value to our community. Second, it was great to see a heterogeneous, global team successfully conduct the project and deliver on time. Third, we were able to overcome challenges thanks to organization, team effort and the apt duration of Google Season of Docs. 
 
-In future projects we would do an assessment of key risk such as team members dropping out. We would put a transparent plan B in place to cover the most common risks from the start. Doing so reduces insecurity, eases the burden of the remaining team and supports personal decisions of drop outs. 
+In future projects we would do an assessment of key risks such as team members dropping out, or lack of momentum over August when many contributors take a long vacation. We would plan responses to cover the most common risks from the start. Doing so reduces insecurity, eases the burden of the remaining team and supports team members to adapt to their circumstances. 
 
-Our team consisted of a project lead, two main contributors, a group of supporting volunteers and two GSoD admins. We learned how to meet each person at their own pace throughout different phases of their contribution and stages of the project. The project lead role helped us  manage different energy levels, preferred time of work while structuring and leading progress and content meetings alike. Based on this experience we advise other projects with multiple contributors to carefully choose a suitable person for project lead responsibilities. 
+Our team consisted of a project lead, two main contributors, a group of supporting volunteers and two GSoD admins. We learned how to meet each person at their own pace throughout different phases of their contribution and stages of the project. The project lead role helped us  manage different energy levels and preferred working hours, while organizing and leading progress and content meetings along the way. Based on this experience we advise other projects with multiple contributors to carefully choose a suitable person for project lead responsibilities. 
 
+# Appendix
 
+We would like to acknowledge authors of documentation incorporated into the new knowledgebase who are not mentioned above. In particular, Liz Hare, for her documentation on good accessibility practices.
 
- 
+Project links
 
-
-
-------------
-
-Meeting minutes: https://gitlab.com/rconf/userorganization/-/wikis/GSOD-Meeting-Minutes-TOC
-
-Original Proposal: https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Proposal
-
-Infoboard Gitlab: https://gitlab.com/rconf/userinfoboard
-
-Knowledgebase Gitlab: https://gitlab.com/rconf/userknowledgebase
-
-------------
-Case study guidance
-Keeping a weekly log of project updates will help you create your case study. For each week, record project progress (including links to pull requests, issues, or conversations, where useful), what went well (or not well), things you learned, and questions that were asked.
-When writing your case study, be kind. Avoid blame and keep it constructive. Remember that case studies are public!
-Use the same tone in your case study as you would for a blog post or tutorial; don’t be overly formal.
+- Original Proposal: https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Proposal
+- Meeting minutes: https://gitlab.com/rconf/userorganization/-/wikis/GSOD-Meeting-Minutes-TOC
+- Infoboard Gitlab: https://gitlab.com/rconf/userinfoboard
+- Knowledgebase Gitlab: https://gitlab.com/rconf/userknowledgebase
