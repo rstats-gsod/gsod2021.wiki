@@ -54,10 +54,10 @@ _Who worked on this project (use usernames if requested by participants)? How di
 
 The people working on this project were: 
 
- - Noa Tamir [(@noatamir)](https://github.com/noatamir), senior writer/project lead. 
- - Ben Ubah [(@benubah)](https://github.com/benubah), technical writer (information board). 
- - Sangeet Moy Das [(@sangeetm)](https://github.com/sangeetm), technical writer (knowledgebase), May - August.
- - Andrea Sánchez-Tapia [(@andreasancheztapia)](https://github.com/andreasancheztapia), technical writer (knowledgebase), October - December.
+ - Noa Tamir ([@noatamir](https://github.com/noatamir)), senior writer/project lead. 
+ - Ben Ubah ([@benubah](https://github.com/benubah)), technical writer (information board). 
+ - Sangeet Moy Das ([@sangeetm](https://github.com/sangeetm)), technical writer (knowledgebase), May - August.
+ - Andrea Sánchez-Tapia ([@andreasancheztapia](https://github.com/andreasancheztapia)), technical writer (knowledgebase), October - December.
 
 The following people contributed as volunteers: 
 
