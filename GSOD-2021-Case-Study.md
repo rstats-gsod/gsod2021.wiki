@@ -1,8 +1,8 @@
-# The R Project: Organize useR! Conference Documentation
+# Organize useR! Conference Documentation
 
 Organization or Project: The R Project ([Season of Docs 2021 wiki](https://github.com/rstats-gsod/gsod2021/wiki))
 
-Organization Description: [R](https://www.r-project.org/) is an integrated suite of software facilities for data manipulation, calculation, and graphical display. There are thousands of add-on packages available through the [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/), extending the core functionality of R to cover a wide range of tools for modern data science. 
+Organization Description: The R Project maintains and develops [R](https://www.r-project.org/), an integrated suite of software facilities for data manipulation, calculation, and graphical display. There are thousands of add-on packages available through the [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/), extending the core functionality of R to cover a wide range of tools for modern data science. 
 
 Authors: [Matt Bannert (\@mbannert)](https://github.com/mbannert), [Noa Tamir (\@noatamir)](https://github.com/noatamir), [Heather Turner (\@hturner)](https://github.com/hturner)
 
@@ -10,15 +10,15 @@ Authors: [Matt Bannert (\@mbannert)](https://github.com/mbannert), [Noa Tamir (\
 
 _What Problem Were You Trying to Solve With New or Improved Documentation?_
 
-[useR!](https://www.r-project.org/conferences/), the annual conference of The R Project for Statistical Computing, is organized by a different team of community organizers each year. Before this project, information was mainly passed from one organizing team to the next in the form of a large directory or repository of files produced during the organization. This was hard to navigate, with a lot of extraneous local or event-specific detail. Long-term history was not well-preserved, with some pieces of information gathered centrally, but other information scattered in direct messages, emails, or documents that were not passed on, or that was only stored in people's memories. This meant that organizers often re-evaluated/re-designed similar tools or processes and they often found it easier to ask questions of past organizers than to find out information for themselves. It also made it hard to ensure improvements made one year were carried over to later years.
+[useR!](https://www.r-project.org/conferences/), the annual conference of the R Project, is organized by a different team of community organizers each year. Before this Season of Docs project, information was mainly passed from one organizing team to the next in the form of a large repository of files produced during the organization. This was hard to navigate, with a lot of extraneous local or event-specific detail. Long-term history was not well-preserved, with some pieces of information gathered centrally, but other information scattered in direct messages, emails, or documents that were not passed on, or stored only in people's memories. This meant that organizers often re-evaluated/re-designed similar tools or processes and found it easier to ask questions of past organizers than to find out information for themselves. It also made it hard to ensure that improvements made one year were carried over to later years.
 
-New and improved documentation was required to ease the burden on both conference organizers and the voluntary groups that support them across the years, such as the R Foundation Conference Committee (RFCC). This became even more important with the higher demands on organizers due to the requirement for a strong online component.
+New and improved documentation was required to ease the burden on both conference organizers and the voluntary groups that support them across the years, such as the R Foundation Conference Committee (RFCC). This became even more important with the higher demands on organizers due to the need for a strong online component.
 
 ## Proposal abstract
 
 _A brief summary of the original organization proposal_
 
-This aim of this project was to gather facts about previous useR! conferences along with existing pieces of documentation and organize this information into two main outputs: a useR! knowledge base and an interactive information dashboard. The knowledge base was proposed to take the form of an online book, inspired by examples such as the [satRdays knowledge base](https://knowledgebase.satrdays.org/) and the [DISCOVER cookbook](https://discover-cookbook.numfocus.org/). The information dashboard was proposed as a tool to interactively browse historical information. 
+The [proposal for Season of Docs](https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Proposal) was to gather facts about previous useR! conferences along with existing pieces of documentation and organize this information into two main outputs: a useR! knowledge base and an interactive information dashboard. The knowledge base was proposed to take the form of an online book, inspired by examples such as the [satRdays knowledge base](https://knowledgebase.satrdays.org/) and the [DISCOVER cookbook](https://discover-cookbook.numfocus.org/). The information dashboard was proposed as a tool to interactively browse historical information. 
 
 Together, the knowledge base and information board would provide comprehensive, centralized documentation that would help to sustain a high-quality conference and to facilitate longer-term planning.
 
@@ -26,15 +26,29 @@ Together, the knowledge base and information board would provide comprehensive, 
 
 <!-- Matt: I suggest to write one paragraph, i.e., at least 2 sentences for each of these questions / bullets (and then probably remove the h3 header artificially introduced by me. -->
 
-### How you created your proposal (and link to the original project ideas page).
+### Creating the proposal
+
+_How did you come up with your Season of Docs proposal? What process did your organization use to decide on an idea? How did you solicit and incorporate feedback?_
 
 The 2021 edition of useR! was explicitly advertised as an online conference early on. Doing so allowed for an unprecedented inclusivity, welcoming participants from more than 130 countries. This global community effort also provided the seeding ground for this GSoD project.
 
-One of the organizing team (\@benubah) asked if the R Project was taking part in Season of Docs and came up with the original idea for an information board. He discussed it with \@hturner, who suggested the knowledgebase idea.
+\@benubah asked on the useR! 2021 Slack if the R Project was taking part in Season of Docs and came up with the original idea for a useR! information board. He discussed it by DM with \@hturner, who suggested the knowledgebase idea.
 
-\@hturner teamed up with \@mbannert to take on the role of project administrators, setting up a GitHub organization based on the [R Project's Summer of Code GitHub](https://github.com/rstats-gsoc). \@hturner drafted proposals based on each of the [project ideas](https://github.com/rstats-gsod/gsod2021/wiki/table-of-proposed-documentation-projects). These ideas were shared with the R Foundation, the R Project's GSoC Google Group (gsoc-r) and the useR! 2021 organizer Slack for feedback.
+\@hturner teamed up with another useR! 2021 organizer, \@mbannert, to take on the role of administrators, setting up a GitHub organization based on the [R Project's Summer of Code GitHub](https://github.com/rstats-gsoc). \@hturner drafted proposals based on each of the [project ideas](https://github.com/rstats-gsod/gsod2021/wiki/table-of-proposed-documentation-projects) discussed on Slack. These ideas were shared with the R Foundation, the R Project's GSoC Google Group (gsoc-r) and the useR! 2021 organizer Slack for feedback.
 
 Several volunteers stepped forward to help with the project. In consultation with these volunteers it was decided to merge the ideas for the final proposal.
+
+### Budget
+
+_Include a short section on your budget. How did you estimate the work? Were there any unexpected expenses? Did you end up spending less than the grant award? Did you have other funds outside of Season of Docs that you were able to use?_
+
+There was experience in the team of working as freelancers and hiring freelancers, both in high-income countries (in Europe) and lower-middle-income countries (in Africa and Asia). This helped us to set appropriate rates for budgeting.
+
+Given the two components of the project and to maximise the opportunities for candidates, we budgeted for two technical writers from lower-middle-income countries to work approximately 30 hours/month over 6 months and one senior writer from a high-income country to work 4-6 hours/month over 6 months. Volunteers named on the proposal were given the option of a $500 stipend.
+
+We did not have any additional funding, so we also needed to budget for payment processing fees. The amount was somewhat uncertain in advance, but the 3% that we allowed covered these costs.
+
+## Participants
 
 ### How you recruited and selected a technical writer or other participants.
 
