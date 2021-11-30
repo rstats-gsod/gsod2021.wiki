@@ -95,10 +95,11 @@ With the Open Collective set up, we selected the technical writers and informed 
 | Phase 1a    | Deploy book with skeleton sections | Deploy prototype with initial figures based on existing data | 2 July |
 | Mid-phase 1 meeting | | | 2 July |
 | Phase 1b | Gather information; fill out initial sections | Add summaries based on existing/easily accessible data | 30 July |
-| Delivery Phase 1/Kick-off Phase 2 |  | | 30 July |
+| Delivery Phase 1/Kick-off Phase 2 meeting|  | | 30 July |
 | Phase 2a | Fill out further sections based on gathered information |  Gather information for further summaries | 12 October |
 | Mid-phase 2 meeting | | | 12 October |
 | Phase 2b | Complete sections of high-priority for useR! 2022 | Complete summaries prioritised by steering committee | 16 November |
+| Delivery Phase 2 meeting | | | 16 November |
 | Prepare and submit case study | | | 30 November |
 
 For both the knowledgebase and the information board, the regular meetings provided the opportunity to set more specific goals for the next half-phase, in collaboration with the steering committee. The work plan was adapted to make the most of the time we had budgeted for.
