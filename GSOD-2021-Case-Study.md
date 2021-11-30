@@ -65,7 +65,6 @@ The following people contributed as volunteers:
 - John Nash ([@nashjc](https://gitlab.com/nashjc)) (copyeditor, steering committee)
 - Heather Turner ([@hturner](https://github.com/hturner)), Matt Bannert ([@mbannert](https://github.com/mbannert)) (GSoD admins, steering committee)
 - Achim Zeleis ([@zeileis](https://github.com/zeileis)) (steering committee)
-- Liz Hare ([@LizHareDogs](https://github.com/LizHareDogs)), Dorothea Hug Peter ([@dorothea.hug](https://gitlab.com/users/dorothea.hug)), Rocío Joo ([@rociojoo](https://github.com/rociojoo)), Natalia Morandeira ([@nmorandeira](https://github.com/nmorandeira))(writer)
 
 Expressions of interest from technical writers were invited when emailing the gsoc-r mailing list and posting on the R community Slack groups. Potential writers were asked to email the admins with links to their technical
 writing work or portfolio/résumé/CV. We received a few applications in response and these candidates helped to finalise the proposal.
@@ -149,33 +148,35 @@ The metrics we proposed and the current status is outlined below:
 
 4. At least two community members that are not directly involved in the project contribute corrections/updates to the documentation or data sources it relies on, by making a pull request or commit to the git repository.
 
-Because useR! is an annual conference, usage rate metrics will become most useful only after July 2022 when the 2022 edition of the conference is in the books and a new team of organizers takes over. Apart from usage and popularity metrics, the time to reach certain milestones within the yearly conference cycle are potential benchmarks to show the value of of the documentation project. Feedback from the yearly, local organizers collected by more time invariant parts of useR! organization such as the R Foundation Conference Committee or the recently assembled global useR! working group is a valuable future metric. In addition, metrics that measure the scope of the documentation such as the amount of old documentation that was replaced give insights already today.
+    _There were no pull requests made by contributors outside the project. However, several members of the useR! 2021 team not directly involved in the project contributed content via issues, including
+ - Rocio Joo ([organizer roles, [#23](https://gitlab.com/rconf/userknowledgebase/-/issues/23#note_662445678))
+ - Natalia Morandeira ([information on code of conduct [#41](https://gitlab.com/rconf/userknowledgebase/-/issues/41))
+ - Dorothea Hug Peter ([information on sponsorship [#21](https://gitlab.com/rconf/userknowledgebase/-/issues/41))_
 
- 
-<!-- 
+The metrics that measure the scope of the documentation demonstrate the success of the project in incorporating and extending existing information. In future, we would not expect the scope to expand too much, but will require useR! organizers and other community members to help keep the documentation up-to-date. For monitoring contribution, it seems it is important to track issues, not just commits/pull requests.
 
-At least 80% of the conference-related markdown files currently maintained in the useRorganization GitLab repository and the Forwards conferences and event_best_practices GitHub repositories are deprecated by incorporating and updating that information in the knowledgebase.  noa/heather check with Andrea or manually
-The information board documents key information (e.g. keynote speakers, program committee members, presentation numbers) for at least 5 years, up to the present year.  noa: done for X years back  The new dashboard is used by useR! organizers and the wider R community. This would be measured by searching for links to the dashboard in the organizer communication (e.g. Slack workspace) and internet (e.g. with Google Search Console).  new organizers are using it. X% of uinique users are from the USoA where the current organizers are from  - it is our biggest source of  users at the moment [working group shortlink, USA organizers shortlink] 
-At least two community members that are not directly involved in the project contribute corrections/updates to the documentation or data sources it relies on, by making a pull request or commit to the git repository. this is in one of hte meeting minutes and Andrea or Ben know more names. As many as X, so Y times obver -->
+To be effective, the documentation should be used by current and incoming organizers. Using the current metrics, we are not be able to track such use directly. So, we will provide different organizing teams with short links to help identify when visitors are on a particular organizing team. Similar links could help to track visits from other sources. We expect both the knowledgebase and infoboard to be used more widely over the coming months, now that the documentation is more comprehensive.
 
+Qualitative feedback from the organizing team could also be collected by  the R Foundation Conference Committee or the recently assembled global useR! working group, to help assess the usefulness of the documentation.
 
+## Analysis
 
+_What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.)_
 
 ### What went well? 
 
-The project management worked well and was able to overcome major hurdles such key contributors dropping out. We were able to integrate and coordinate a diverse group of people across timezones. We would definitely choose similar roles for such project again -- in particular the project lead role paid off. 
+The project management worked well and helped us to overcome the hurdles we faced. We were able to integrate and coordinate a diverse group of people across wide-ranging time zones. We would definitely organize the team in a similar way for future projects -- in particular hiring someone for the project lead role really paid off, it would have been difficult for the admins or other volunteers to manage the project on top of other work.
 
 ### What was unexpected? What hurdles or setbacks did you face?
 
-In August multiple contributors were unavailable for a several weeks due to personal reasons. One person decided not to come back and the team had to recruit a replacement and regroup. To make up for the lost time, we had to increase our pace in the last three months of the project. An additional, but minor hurdle was the availability of historical information to the entire team. 
+In August multiple contributors were unavailable for a several weeks due to various personal reasons. As mentioned earlier, one of our technical writers had to withdraw after a period of absence, so the team had to recruit a replacement and regroup. To make up for the lost time, we had to increase our pace in the last two months of the project and the writers continued to work a little beyond the planned Nov 16 delivery date to complete some issues. An additional, but minor hurdle was the availability of historical information to the entire team.
 
-
-
-
-
+## Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.)
 ## Did this project result in any new or updated processes or procedures in your organization?
 
-Given the size and scope the useR! conferences, useR! 2022 was already in the making when the GSOD project started. Hence we expect our work to graze the upcoming useR! but have much larger effect on future organizers and the R Foundation Conference Committee. Because local organizers are volunteers that change every year, we believe that a comprehensive guide to common useR! processes has the most substantial impact at the beginning of a cycle when teams are being formed and tasks are shared. The same is likely the case for the statistics on the conferences that help analyze trends around the conferences as they help to set the focus for the respective upcoming conference. 
+Given the size and scope of the useR! conference, useR! 2022 was already in the making when the GSoD project started. Hence we expect our work to graze the upcoming useR! but have much larger effect in future years. 
+
+Because local organizers are volunteers that change every year, we believe that a comprehensive guide to common useR! processes has the most substantial impact at the beginning of a cycle when teams are being formed and tasks are shared. The same is likely the case for the statistics on the conferences that help analyze trends around the conferences as they help to set the focus for the respective upcoming conference. 
 
 The onboarding process for new useR! organizers will make use of both documentation tools. Particularly, pointers from one organization team to the next can use the new documentation as a homogeneous, quality source to refer to.  After each useR! conference organizers will update both, the information dashboard and the knowledge base.
 
