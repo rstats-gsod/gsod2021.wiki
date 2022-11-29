@@ -186,7 +186,6 @@ We would like to acknowledge authors of documentation incorporated into the new 
 
 Project links
 
-- Original Proposal: https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Proposal
-- Meeting minutes: https://gitlab.com/rconf/userorganization/-/wikis/GSOD-Meeting-Minutes-TOC
-- Information board Gitlab: https://gitlab.com/rconf/userinfoboard
-- Knowledgebase Gitlab: https://gitlab.com/rconf/userknowledgebase
+- Original Proposal: https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Proposal
+- R Dev Guide GitHub repo: https://github.com/r-devel/rdevguide
+- Wiki with meeting minutes and further details: https://github.com/rstats-gsod/gsod2022/wiki/
